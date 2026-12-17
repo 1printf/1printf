@@ -1,10 +1,8 @@
 <div align="center">
 
-# Hi, I'm Kunyu Xing (`1printf`) 👋
+<img src="./assets/banner.svg" alt="Kunyu Xing (1printf) - Computer Vision & AI Engineering" width="100%" />
 
-**Computer Science Undergrad ('27) · Computer Vision & AI Application Engineering**
-
-Focus on Industrial CV Deployment (`YOLO` · `ONNX` · `TensorRT`) & Practical LLM Systems (`RAG` · `VLM`)
+<br />
 
 [![GitHub](https://img.shields.io/badge/GitHub-1printf-181717?style=flat-square&logo=github)](https://github.com/1printf)
 [![Email](https://img.shields.io/badge/Email-3575279739%40qq.com-1B365D?style=flat-square&logo=maildotru&logoColor=white)](mailto:3575279739@qq.com)

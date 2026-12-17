@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Kunyu Xing (1printf) - Computer Vision and AI Application Engineering">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#132342"/>
+      <stop offset="100%" stop-color="#1B365D"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="glowRight" cx="85%" cy="45%" r="38%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#818CF8" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0B1220" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <!-- Base card -->
+  <rect x="1" y="1" width="1198" height="238" rx="16" fill="url(#bgGrad)" stroke="#2A4365" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="238" rx="16" fill="url(#dotGrid)"/>
+  <rect x="1" y="1" width="1198" height="238" rx="16" fill="url(#glowRight)"/>
+
+  <!-- Left accent bar -->
+  <rect x="44" y="42" width="4" height="156" rx="2" fill="url(#accentGrad)"/>
+
+  <!-- Top pill badge -->
+  <rect x="68" y="42" width="298" height="28" rx="14" fill="#1E293B" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1"/>
+  <circle cx="85" cy="56" r="4" fill="#38BDF8"/>
+  <text x="98" y="60.5" fill="#BAE6FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.2">COMPUTER VISION · AI ENGINEERING</text>
+
+  <!-- Main Heading -->
+  <text x="68" y="122" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="0.5">Kunyu Xing</text>
+  <text x="328" y="122" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="26" font-weight="600">@1printf</text>
+
+  <!-- Subtitle -->
+  <text x="68" y="160" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400">CV Deployment (YOLO · ONNX · TensorRT)  ·  Offline RAG &amp; Multimodal LLM Systems</text>
+
+  <!-- Bottom tags -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500">
+    <rect x="68" y="178" width="96" height="24" rx="6" fill="#0F172A" fill-opacity="0.7" stroke="#334155" stroke-width="1"/>
+    <text x="116" y="194" text-anchor="middle" fill="#93C5FD">PyTorch</text>
+
+    <rect x="174" y="178" width="110" height="24" rx="6" fill="#0F172A" fill-opacity="0.7" stroke="#334155" stroke-width="1"/>
+    <text x="229" y="194" text-anchor="middle" fill="#93C5FD">TensorRT</text>
+
+    <rect x="294" y="178" width="112" height="24" rx="6" fill="#0F172A" fill-opacity="0.7" stroke="#334155" stroke-width="1"/>
+    <text x="350" y="194" text-anchor="middle" fill="#A5B4FC">Hybrid RAG</text>
+
+    <rect x="416" y="178" width="116" height="24" rx="6" fill="#0F172A" fill-opacity="0.7" stroke="#334155" stroke-width="1"/>
+    <text x="474" y="194" text-anchor="middle" fill="#A5B4FC">Vision LLM</text>
+
+    <rect x="542" y="178" width="132" height="24" rx="6" fill="#0F172A" fill-opacity="0.7" stroke="#334155" stroke-width="1"/>
+    <text x="608" y="194" text-anchor="middle" fill="#7DD3FC">Chengdu, CN</text>
+  </g>
+
+  <!-- Right minimalist engineering visual (detection frame + pipeline nodes) -->
+  <g transform="translate(885, 36)">
+    <!-- Outer frame -->
+    <rect x="0" y="0" width="265" height="168" rx="12" fill="#0F172A" fill-opacity="0.65" stroke="#334155" stroke-width="1"/>
+    <!-- Window dots -->
+    <circle cx="18" cy="18" r="4" fill="#475569"/>
+    <circle cx="32" cy="18" r="4" fill="#475569"/>
+    <circle cx="46" cy="18" r="4" fill="#475569"/>
+    <text x="247" y="22" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">pipeline.sys</text>
+    <line x1="0" y1="34" x2="265" y2="34" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Minimal CV Detection Box graphic -->
+    <g transform="translate(20, 50)">
+      <!-- Corner brackets -->
+      <path d="M 0 14 L 0 0 L 14 0" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 86 0 L 100 0 L 100 14" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 0 84 L 0 98 L 14 98" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+      <path d="M 86 98 L 100 98 L 100 84" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+      <!-- Inner subtle box -->
+      <rect x="12" y="12" width="76" height="58" rx="4" fill="#38BDF8" fill-opacity="0.08" stroke="#38BDF8" stroke-opacity="0.35" stroke-dasharray="4 3"/>
+      <circle cx="50" cy="41" r="15" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+      <circle cx="50" cy="41" r="4" fill="#38BDF8"/>
+      <text x="50" y="88" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="9.5">FP16 · 1.4ms</text>
+    </g>
+
+    <!-- Connector arrow -->
+    <line x1="128" y1="99" x2="148" y2="99" stroke="#60A5FA" stroke-width="1.8"/>
+    <polygon points="148,95 155,99 148,103" fill="#818CF8"/>
+
+    <!-- Minimal RAG / LLM stack graphic -->
+    <g transform="translate(162, 50)" font-family="ui-monospace, monospace" font-size="10">
+      <rect x="0" y="2" width="84" height="24" rx="5" fill="#1E293B" stroke="#38BDF8" stroke-opacity="0.5"/>
+      <text x="42" y="18" text-anchor="middle" fill="#E2E8F0">FAISS+BM25</text>
+
+      <line x1="42" y1="26" x2="42" y2="38" stroke="#64748B" stroke-width="1.2"/>
+
+      <rect x="0" y="38" width="84" height="24" rx="5" fill="#1E293B" stroke="#818CF8" stroke-opacity="0.55"/>
+      <text x="42" y="54" text-anchor="middle" fill="#E2E8F0">Reranker</text>
+
+      <line x1="42" y1="62" x2="42" y2="74" stroke="#64748B" stroke-width="1.2"/>
+
+      <rect x="0" y="74" width="84" height="24" rx="5" fill="#1E293B" stroke="#A78BFA" stroke-opacity="0.6"/>
+      <text x="42" y="90" text-anchor="middle" fill="#E2E8F0">LLM / VLM</text>
+    </g>
+  </g>
+</svg>
